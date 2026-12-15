@@ -1,4 +1,4 @@
-# Divi-Dead (1998, C's Ware) — Complete English Retranslation & Native Linux SDL2 Engine
+# Divi-Dead (1998, C's Ware) — Complete faithful English Retranslation & Native Linux SDL2 Engine
 
 A complete, from-scratch English retranslation of **Divi-Dead** (*ディヴァイデッド*, C's Ware, 1998) paired with a modernized **native Linux SDL2 desktop engine**, localized handwritten-style campus maps, optional uncensored CG restoration, and modern visual novel quality-of-life features.
 
