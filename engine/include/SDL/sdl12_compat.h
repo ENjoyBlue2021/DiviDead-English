@@ -1,0 +1,88 @@
+/*
+ * SDL 1.2 to SDL 2.0 compatibility shim for Divi-Dead engine.
+ */
+
+#ifndef SDL12_COMPAT_SHIM_H
+#define SDL12_COMPAT_SHIM_H
+
+#include <SDL2/SDL.h>
+
+#ifdef LINUX_DESKTOP
+#include "linux_render.h"
+#endif
+
+/* ---- Surface flags (removed in SDL 2.0) ---- */
+#define SDL_HWSURFACE   0
+#define SDL_SWSURFACE   0
+#define SDL_ASYNCBLIT   0
+#define SDL_HWPALETTE   0
+#define SDL_DOUBLEBUF   0
+#define SDL_FULLSCREEN  SDL_WINDOW_FULLSCREEN
+#define SDL_OPENGLBLIT  0
+#define SDL_RESIZABLE   SDL_WINDOW_RESIZABLE
+#define SDL_NOFRAME     SDL_WINDOW_BORDERLESS
+#define SDL_SRCALPHA    SDL_TRUE
+#define SDL_SRCCOLORKEY SDL_TRUE
+
+/* ---- Global window/renderer/texture (set by SDL_SetVideoMode) ---- */
+extern SDL_Window *g_sdl_window;
+
+/* ---- Removed functions ---- */
+
+#define SDL_WM_SetCaption(t, i) ((void)0)
+#define SDL_EnableKeyRepeat(delay, interval) ((void)0)
+#define SDL_SetAlpha(surface, flags, alpha) ((void)0)
+
+#define SDL_Flip(surface) SDL_UpdateWindowSurface(g_sdl_window)
+#define SDL_UpdateRect(surface, x, y, w, h) SDL_UpdateWindowSurface(g_sdl_window)
+#define SDL_UpdateRects(surface, numrects, rects) SDL_UpdateWindowSurfaceRects(g_sdl_window, (rects), (numrects))
+
+#define SDL_DisplayFormat(surface) \
+    SDL_ConvertSurfaceFormat((surface), SDL_PIXELFORMAT_RGB888, 0)
+#define SDL_DisplayFormatAlpha(surface) \
+    SDL_ConvertSurfaceFormat((surface), SDL_PIXELFORMAT_ARGB8888, 0)
+
+/* SDL_SetVideoMode -> create window */
+extern SDL_Surface *screen_video;
+static inline SDL_Surface *SDL_SetVideoMode_compat(int w, int h, int bpp, Uint32 flags) {
+    (void)bpp;
+    Uint32 window_flags = SDL_WINDOW_SHOWN;
+#ifdef __ANDROID__
+    window_flags |= SDL_WINDOW_OPENGL;
+#elif defined(LINUX_DESKTOP)
+    window_flags |= SDL_WINDOW_RESIZABLE;
+#endif
+    if (flags & SDL_FULLSCREEN) window_flags |= SDL_WINDOW_FULLSCREEN;
+#ifdef LINUX_DESKTOP
+    g_sdl_window = SDL_CreateWindow("Divi-Dead — English Retranslation",
+        SDL_WINDOWPOS_CENTERED, SDL_WINDOWPOS_CENTERED,
+        w * 2, h * 2, window_flags);
+    if (!g_sdl_window) return NULL;
+    if (!linux_render_init(g_sdl_window, w, h)) return NULL;
+    return SDL_CreateRGBSurface(0, w, h, 32, 0x00FF0000, 0x0000FF00, 0x000000FF, 0xFF000000);
+#else
+    g_sdl_window = SDL_CreateWindow("Divi-Dead",
+        SDL_WINDOWPOS_UNDEFINED, SDL_WINDOWPOS_UNDEFINED,
+        w, h, window_flags);
+    if (!g_sdl_window) return NULL;
+#ifdef __ANDROID__
+    /* Dummy surface: we render via OpenGL ES, not window surface */
+    return SDL_CreateRGBSurface(0, w, h, 32, 0, 0, 0, 0);
+#else
+    return SDL_GetWindowSurface(g_sdl_window);
+#endif
+#endif
+}
+#define SDL_SetVideoMode(w, h, bpp, flags) SDL_SetVideoMode_compat((w), (h), (bpp), (flags))
+
+/* ---- Android asset path fix ---- */
+#ifdef __ANDROID__
+static inline SDL_RWops *SDL_RWFromFile_android_fix(const char *file, const char *mode) {
+    if (file == NULL) return NULL;
+    while (file[0] == '.' && file[1] == '/') file += 2;
+    return SDL_RWFromFile(file, mode);
+}
+#define SDL_RWFromFile(file, mode) SDL_RWFromFile_android_fix((file), (mode))
+#endif
+
+#endif /* SDL12_COMPAT_SHIM_H */

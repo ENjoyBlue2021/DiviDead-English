@@ -1,0 +1,97 @@
+1	[Ranmaru] (...The Headmaster's Office and the Infirmary are here.)
+2	I came to the 1st floor of the 2nd Building.
+3	Perhaps because it has become evening, the number of students coming and going seems slightly smaller.
+4	[Ranmaru] (Now... then...)
+5	[Ranmaru] (The Headmaster's Office seems to be firmly locked.)
+6	[Ranmaru] (There doesn't seem to be anyone in the Headmaster's Office.)
+7	[Ranmaru] (...Where did she go?)
+8	[Ranmaru] "Aki-senseeei!"
+9	[Ranmaru] (She's not here... I was hoping to have her return my jacket, though.)
+10	[Ranmaru] "...Hm?"
+11	[Ranmaru] (...The Headmaster's Office door opened.)
+12	[Ranmaru] (Someone came out... Somehow, their movements are awfully cautious.)
+13	[Ranmaru] (Huh? ...That's...)
+14	[Ranmaru] "Yo... Azusa!"
+15	[Voice] "Eek!"
+16	[Ranmaru] "...What are you so startled about?"
+17	[Azusa] "D... D... D..."
+18	[Ranmaru] "What?"
+19	[Azusa] "Don't scare me like that!"
+20	[Azusa] "Haa, haa, haa... I thought my heart was going to stop."
+21	[Ranmaru] "...Azusa, listen."
+22	[Azusa] "W-What?"
+23	[Ranmaru] "Don't yell right in my ear!"
+24	[Azusa] "Ah... S-Sorry about that, alright?"
+25	[Ranmaru] "...That's suspicious."
+26	[Azusa] "W-What is?"
+27	[Ranmaru] "The Headmaster's Office... Is someone in there?"
+28	[Azusa] "...U-Um."
+29	[Ranmaru] "Nobody's in there, right?"
+30	[Azusa] "...Y-Yeah."
+31	[Ranmaru] "Hmm, so in other words, you snuck in."
+32	[Azusa] "...Ugh."
+33	[Ranmaru] "Azusa, who aspires to be an honor student... Why?"
+34	[Ranmaru] "Come on."
+35	[Ranmaru] "Eh, what? I can't hear you."
+36	[Azusa] "Just as I thought... I should have stopped myself."
+37	[Ranmaru] "...Eh?"
+38	[Azusa] "I'm saying... because it was unlocked, I wondered why it was open, and I ended up going inside without thinking!"
+39	[Ranmaru] "...Huh?"
+40	[Azusa] "And then once I actually went inside, I started thinking that if I got found now, everyone might think I unlocked it and snuck in..."
+41	[Azusa] "A-And then, I-I couldn't come out anymore..."
+42	[Ranmaru] "...Haah."
+43	[Azusa] "When I finally worked up the courage and stepped out... th-this happened!"
+44	[Ranmaru] "Got it, I'm convinced... How idiotic."
+45	[Azusa] "Sh-Shut up!"
+46	[Ranmaru] "...But then, who unlocked it?"
+47	[Azusa] "W-Who knows?"
+48	[Ranmaru] "...Someone forgot to lock it?"
+49	[Voice] "Who is it yelling in the hallway?"
+50	[Azusa] "...Ah."
+51	[Ranmaru] (...Kimihito-senpai.)
+52	[Ranmaru] (Somehow... it's hard to meet his eyes.)
+53	[Kimihito] "By any chance, was that voice just now yours, Yuki-san?"
+54	[Azusa] "Ah, yes, that's right... I'm sorry for startling you."
+55	[Ranmaru] (...As expected of an honor student, she's quick to switch gears.)
+56	[Kimihito] "Ah, I don't mind. I was just a little surprised, that's all."
+57	[Kimihito] "...Still, what on earth happened?"
+58	[Ranmaru] "Ah, that's because she--"
+59	--*Grind!*
+60	[Ranmaru] "Ngh--!"
+61	[Azusa] "--Actually, we noticed that the Headmaster's Office was unlocked."
+62	[Azusa] "And then, Hibikiya-kun suggested we try going inside... so we had a bit of an argument."
+63	[Kimihito] "Oh, is that how it was?"
+64	[Kimihito] "...What on earth is wrong with him?"
+65	[Azusa] "Who knows? He caught his hand in the door just a moment ago, so perhaps it's hurting from that?"
+66	[Ranmaru] (Why you... m-my foot...)
+67	[Kimihito] "That's no good. Technically, the Headmaster's Office is off-limits to regular students, after all."
+68	[Azusa] "Still, I think he was probably half-joking, too."
+69	[Kimihito] "Really? Since you're the class rep and you say so, I suppose we'll leave it at that."
+70	[Azusa] "Thank you very much."
+71	[Kimihito] "Still... did someone forget to lock it, I wonder? Alright, keep an eye on things here for a moment; I'll go fetch the key."
+72	[Ranmaru] "...A... Azusaaa."
+73	[Azusa] "Even if you try to make me the bad guy, it won't go that way, you know."
+74	[Ranmaru] "...Who's the one selling out a comrade for self-preservation?"
+75	[Azusa] "Don't be so uptight. Thanks to me, both of us got off without a reprimand, didn't we?"
+76	[Ranmaru] "...You've got some nerve saying that."
+77	[Azusa] "Ah, wait, the Student Council President is coming."
+78	[Kimihito] "Sorry for the wait. Well then, I'll lock it up."
+79	--*Click.*
+80	[Azusa] "Thank you very much indeed."
+81	[Kimihito] "You're welcome. ...Well then, you two."
+82	[Ranmaru] (I really can't believe he's the same person as the Kimihito-senpai in the Student Council Room.)
+83	[Azusa] "...I just remembered something I need to do, too."
+84	[Ranmaru] "Hold on now. Regarding that little skit just now, there's a word I'd like to say to you--"
+85	[Azusa] "--See ya, Ranmaru."
+86	[Ranmaru] (...Damn it.)
+87	[Aki] "Ra-n-ma-ru."
+88	[Ranmaru] "It seems I'm intruding."
+89	[Ranmaru] "Yes, yes, excuse me."
+90	[Aki] "...This isn't a place to relax, you know."
+91	[Ranmaru] "Don't be so stiff about it; it's calming in here, after all."
+92	[Ranmaru] "...Are you mad?"
+93	[Aki] "It's not like I'm mad, but... it's unusual, finding it calming to come here."
+94	[Ranmaru] "Please don't mind it; it's just flattery, after all."
+95	[Ranmaru] "Well then, excuse me."
+96	[Aki] "Don't come back... anymore."
+97	[Aki] "Hm? ...What, it's just Ranmaru."

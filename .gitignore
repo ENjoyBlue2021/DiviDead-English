@@ -1,0 +1,42 @@
+# Original copyrighted game files, archives, media, and user runtime (NEVER commit)
+raw/
+runtime/
+out/
+work/
+tools/
+
+# Compiled binaries and object files
+build/
+*.o
+*.so
+
+# Loose game asset / archive formats (safety net outside raw/ and runtime/)
+*.DL1
+*.dl1
+*.AB
+*.ab
+*.MPG
+*.mpg
+*.AVI
+*.avi
+*.OGG
+*.ogg
+*.MID
+*.mid
+*.BMP
+*.bmp
+*.EXE
+*.exe
+*.7z
+*.zip
+*.sav
+*.SAV
+
+# Python / OS / editor artifacts
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.DS_Store
+*.swp
+*~

@@ -1,0 +1,189 @@
+# Divi-Dead Locked Translation Memory (KIND<TAB>COUNT<TAB>JP_SOURCE<TAB>EN_TRANSLATION)
+# Covers all 44 unique OPTIONs (929 opcodes), all 18 SAVE_TITLEs, and context-independent location/SFX/exploration boilerplate.
+# Context-dependent dialogue replies (e.g. "ああ", "そう") are intentionally left for contextual block translation.
+OPTION	118	　２階へ	 To 2F
+OPTION	117	　３階へ	 To 3F
+OPTION	112	　外へ出る	 Go outside
+OPTION	111	　１階へ	 To 1F
+OPTION	90	　外に出る	 Go outside
+OPTION	74	　屋上へ	 To the rooftop
+OPTION	36	　他の場所へ	 Somewhere else
+OPTION	27	　学長室へ	 Headmaster's Office
+OPTION	26	　ベランダに出る	 Out to the balcony
+OPTION	25	　保健室へ	 To the Infirmary
+OPTION	21	　茶道部へ	 Tea Ceremony Club
+OPTION	20	　中に入る	 Go inside
+OPTION	19	　駐車場を見る	 Check parking lot
+OPTION	15	　閲覧室へ	 To the Reading Room
+OPTION	14	　美術室へ	 To the Art Room
+OPTION	13	　森の奥へ	 Deeper into forest
+OPTION	12	　ロビーへ	 To the Lobby
+OPTION	9	　本校舎へ	 To Main Building
+OPTION	9	　第２グランドへ	 To 2nd Ground
+OPTION	7	　自分の部屋へ	 To my room
+OPTION	6	　グランドへ	 To Sports Ground
+OPTION	5	　第２校舎へ	 To 2nd Building
+OPTION	5	　離れに入る	 Enter the Annex
+OPTION	4	　図書館へ	 To the Library
+OPTION	4	　体育館へ	 To the Gymnasium
+OPTION	4	　勇太の部屋へ	 To Yuta's room
+OPTION	4	　部屋から出る	 Leave the room
+OPTION	3	　食堂へ	 To the Cafeteria
+OPTION	3	　君人の部屋へ	 To Kimihito's room
+OPTION	2	　学院に行く	 Go to the Academy
+OPTION	1	　ベランダに出る。	 Out to the balcony.
+OPTION	1	　廊下に出る。	 Out to the hallway.
+OPTION	1	　廊下に出る	 Out to the hallway
+OPTION	1	　２階	 2nd Floor
+OPTION	1	　１階	 1st Floor
+OPTION	1	　覗く	 Peek inside
+OPTION	1	　止める	 Stop
+OPTION	1	　姉小路の屋敷跡へ	 Anekoji Ruins
+OPTION	1	　遊歩道へ	 To the Promenade
+OPTION	1	　上の階へ	 Upstairs
+OPTION	1	　男子寮前へ	 Front of Boys' Dorm
+OPTION	1	　『分かった』	 "Understood."
+OPTION	1	　『嫌だ』	 "I refuse."
+OPTION	1	　男子寮へ	 To the Boys' Dorm
+SAVE_TITLE	1	１日目朝	D1: Morning
+SAVE_TITLE	1	１日目昼	D1: Noon
+SAVE_TITLE	1	１日目夕	D1: Evening
+SAVE_TITLE	1	１日目夜	D1: Night
+SAVE_TITLE	1	２日目朝	D2: Morning
+SAVE_TITLE	1	２日目昼	D2: Noon
+SAVE_TITLE	1	２日目夕	D2: Evening
+SAVE_TITLE	1	２日目夜	D2: Night
+SAVE_TITLE	1	３日目朝	D3: Morning
+SAVE_TITLE	1	３日目昼	D3: Noon
+SAVE_TITLE	1	３日目夕	D3: Evening
+SAVE_TITLE	1	３日目夜	D3: Night
+SAVE_TITLE	1	４日目朝	D4: Morning
+SAVE_TITLE	1	４日目昼	D4: Noon
+SAVE_TITLE	1	４日目夕	D4: Evening
+SAVE_TITLE	1	４日目夜	D4: Night
+SAVE_TITLE	1	５日目？	D5: ?
+SAVE_TITLE	1	５日目夜	D5: Night
+BOILERPLATE	51	【蘭丸】　（……さてと）	[Ranmaru] (...Now then.)
+BOILERPLATE	46	【蘭丸】　（……さて）	[Ranmaru] (...Now then.)
+BOILERPLATE	32	【蘭丸】　（……誰もいない）	[Ranmaru] (...Nobody's here.)
+BOILERPLATE	29	　――コンコンッ。	--*Knock, knock.*
+BOILERPLATE	29	\W　ここは食堂だ。	This is the Cafeteria.
+BOILERPLATE	29	\W　ここは３階だ。	This is the 3rd floor.
+BOILERPLATE	27	　――ドクンッ。	--*Ba-dump.*
+BOILERPLATE	27	【蘭丸】　（……行くか）	[Ranmaru] (...Guess I'll go.)
+BOILERPLATE	23	\W　ここは遊歩道だ。	This is the Promenade.
+BOILERPLATE	22	\W　ここは自分の部屋だ。	This is my room.
+BOILERPLATE	22	\W　ここは体育館だ。	This is the Gymnasium.
+BOILERPLATE	20	\W　ここは第２校舎の１階だ。	This is the 1st floor of the 2nd Building.
+BOILERPLATE	19	【蘭丸】　へっくし。	[Ranmaru] Achoo.
+BOILERPLATE	19	\W　ここはグランドだ。	This is the Sports Ground.
+BOILERPLATE	19	\W　ここは第２グランドだ。	This is the 2nd Ground.
+BOILERPLATE	19	\W　ここは２階だ。	This is the 2nd floor.
+BOILERPLATE	17	\W　ここは本校舎の１階だ。	This is the 1st floor of the Main Building.
+BOILERPLATE	17	\W　体育館に来た。	I came to the Gymnasium.
+BOILERPLATE	17	\W　グランドに来た。	I came to the Sports Ground.
+BOILERPLATE	16	\W　ここは２階の東側だ。	This is the east wing of the 2nd floor.
+BOILERPLATE	15	\W　ベランダに出た。	I stepped out onto the balcony.
+BOILERPLATE	14	\W　ここは屋上だ。	This is the rooftop.
+BOILERPLATE	14	　――ドクンッ！	--*Ba-dump!*
+BOILERPLATE	13	　――カチッ。	--*Click.*
+BOILERPLATE	13	\W　第２校舎の１階に来た。	I came to the 1st floor of the 2nd Building.
+BOILERPLATE	12	【蘭丸】　（……誰もいないな）	[Ranmaru] (...Nobody's here, huh.)
+BOILERPLATE	12	\W　ここは２階の西側だ。	This is the west wing of the 2nd floor.
+BOILERPLATE	12	\W　女子寮前に来た。	I came to the front of the Girls' Dorm.
+BOILERPLATE	11	\W　ここは男子寮の前だ。	This is the front of the Boys' Dorm.
+BOILERPLATE	11	【蘭丸】　（さて……と）	[Ranmaru] (Now... then.)
+BOILERPLATE	10	\W　図書館前に来た。	I came to the front of the Library.
+BOILERPLATE	10	\W　屋上に来た。	I came up to the rooftop.
+BOILERPLATE	10	\W　遊歩道に来た。	I came to the Promenade.
+BOILERPLATE	10	\W　３階の東側だ。	The east wing of the 3rd floor.
+BOILERPLATE	10	【蘭丸】　（……行こう）	[Ranmaru] (...Let's go.)
+BOILERPLATE	10	【蘭丸】　（……知っている奴は、いないな）	[Ranmaru] (...Doesn't look like anyone I know is here.)
+BOILERPLATE	9	\W　ここは図書館前だ。	This is the front of the Library.
+BOILERPLATE	9	\W　本校舎の１階に来た。	I came to the 1st floor of the Main Building.
+BOILERPLATE	9	\W　ここは図書館のロビーだ。	This is the Library Lobby.
+BOILERPLATE	9	【三郎】　ばうっ。	[Saburo] *Arf!*
+BOILERPLATE	8	\W　第２グランドに来た。	I came to the 2nd Ground.
+BOILERPLATE	8	\W　屋上だ。	The rooftop.
+BOILERPLATE	8	\W　ここはベランダだ。	This is the balcony.
+BOILERPLATE	8	　駐車場には、リムジンがある。	There is a limousine in the parking lot.
+BOILERPLATE	8	\W　森の途中まで来た。	I came partway into the forest.
+BOILERPLATE	8	\W　ここは女子寮前だ。	This is the front of the Girls' Dorm.
+BOILERPLATE	8	蘭丸　　|……さてと。	[Ranmaru] ...Now then.
+BOILERPLATE	8	\W　ここは３階の西側だ。	This is the west wing of the 3rd floor.
+BOILERPLATE	7	　――コンコン。	--*Knock, knock.*
+BOILERPLATE	7	\W　自分の部屋に戻ってきた。	I returned to my room.
+BOILERPLATE	7	\W　ここは図書館の前だ。	This is the front of the Library.
+BOILERPLATE	7	\W　図書館のロビーに来た。	I came to the Library Lobby.
+BOILERPLATE	7	\W　ここはロビーだ。	This is the Lobby.
+BOILERPLATE	7	\W　ここは閲覧室だ。	This is the Reading Room.
+BOILERPLATE	7	\W　３階の西側に来た。	I came to the west wing of the 3rd floor.
+BOILERPLATE	7	\W　男子寮の前に来た。	I came to the front of the Boys' Dorm.
+BOILERPLATE	7	\W　ここは３階の東側の廊下だ。	This is the 3rd floor east-wing hallway.
+BOILERPLATE	7	\W　ここは３階の西側の廊下だ。	This is the 3rd floor west-wing hallway.
+BOILERPLATE	7	\W　ここは２階の東側の廊下だ。	This is the 2nd floor east-wing hallway.
+BOILERPLATE	7	\W　ここは２階の西側の廊下だ。	This is the 2nd floor west-wing hallway.
+BOILERPLATE	6	\W　ここは女子寮だ。	This is the Girls' Dorm.
+BOILERPLATE	6	\W　２階の西側に来た。	I came to the west wing of the 2nd floor.
+BOILERPLATE	6	【蘭丸】　（……保健室か）	[Ranmaru] (...The Infirmary, huh.)
+BOILERPLATE	6	\W　図書館の前に来た。	I came to the front of the Library.
+BOILERPLATE	6	\W　３階の西側だ。	The west wing of the 3rd floor.
+BOILERPLATE	6	\W　本校舎の１階だ。	The 1st floor of the Main Building.
+BOILERPLATE	6	\W　外に出た。	I went outside.
+BOILERPLATE	6	\W　２階の廊下に来た。	I came to the 2nd floor hallway.
+BOILERPLATE	6	【蘭丸】　（さてと）	[Ranmaru] (Now then.)
+BOILERPLATE	6	\W　ここは３階の東側だ。	This is the east wing of the 3rd floor.
+BOILERPLATE	5	\W　２階に来た。	I came to the 2nd floor.
+BOILERPLATE	5	\W　食堂に来た。	I came to the Cafeteria.
+BOILERPLATE	5	　――チリン。	--*Jingle.*
+BOILERPLATE	5	\W　ここは、第２校舎の１階だ。	This is the 1st floor of the 2nd Building.
+BOILERPLATE	5	\W　３階に来た。	I came to the 3rd floor.
+BOILERPLATE	5	\W　２階の西側だ。	The west wing of the 2nd floor.
+BOILERPLATE	5	\W　閲覧室に来た。	I came to the Reading Room.
+BOILERPLATE	5	\W　自分の部屋に帰ってきた。	I came back to my room.
+BOILERPLATE	5	\W　３階の廊下に来た。	I came to the 3rd floor hallway.
+BOILERPLATE	5	【蘭丸】　（……寒い）	[Ranmaru] (...It's cold.)
+BOILERPLATE	4	　――ガタタンッ！	--*Clatter!*
+BOILERPLATE	4	　コンコンッ。	*Knock, knock.*
+BOILERPLATE	4	\W　ぼくは３階に来た。	I came to the 3rd floor.
+BOILERPLATE	4	　――チュッ。	--*Smooch.*
+BOILERPLATE	4	　――グイッ。	--*Tug.*
+BOILERPLATE	4	【蘭丸】　……へっくし。	[Ranmaru] ...Achoo.
+BOILERPLATE	4	　――ガサッ。	--*Rustle.*
+BOILERPLATE	4	\W　２階の東側に来た。	I came to the east wing of the 2nd floor.
+BOILERPLATE	4	\W　第２グランドだ。	The 2nd Ground.
+BOILERPLATE	4	【蘭丸】　（……鍵がかかっている）	[Ranmaru] (...It's locked.)
+BOILERPLATE	4	\W　本校舎の中庭に来た。	I came to the Main Building courtyard.
+BOILERPLATE	4	　【蘭丸】　（……さて）	[Ranmaru] (...Now then.)
+BOILERPLATE	4	\W　美術室の中だ。	Inside the Art Room.
+BOILERPLATE	4	『バグ発見』	"Bug found."
+BOILERPLATE	4	【蘭丸】　（……静かだ）	[Ranmaru] (...It's quiet.)
+BOILERPLATE	4	\W　ここは女子寮の前だ。	This is the front of the Girls' Dorm.
+BOILERPLATE	4	蘭丸　　|……行ってもしようが無いだろ。	[Ranmaru] ...No point going there anyway.
+BOILERPLATE	3	\W　ぼくはベランダに出た。	I stepped out onto the balcony.
+BOILERPLATE	3	　――ゴンッ。	--*Thud.*
+BOILERPLATE	3	【蘭丸】　（さて……行くか）	[Ranmaru] (Now then... shall I go?)
+BOILERPLATE	3	　……寒い。	...It's cold.
+BOILERPLATE	3	　チリンッ。	*Jingle.*
+BOILERPLATE	3	　――コツ。	--*Tap.*
+BOILERPLATE	3	　ここは本校舎の１階だ。	This is the 1st floor of the Main Building.
+BOILERPLATE	3	　――ゴクッ。	--*Gulp.*
+BOILERPLATE	3	【蘭丸】　（……静かだな）	[Ranmaru] (...Sure is quiet.)
+BOILERPLATE	3	【犬】　バウッ。	[Dog] *Woof.*
+BOILERPLATE	3	【犬】　バウッ！	[Dog] *Woof!*
+BOILERPLATE	3	\W　ここは図書館だ。	This is the Library.
+BOILERPLATE	3	【蘭丸】　（……茶道部か）	[Ranmaru] (...The Tea Ceremony Club, huh.)
+BOILERPLATE	3	\W　３階の東側に来た。	I came to the east wing of the 3rd floor.
+BOILERPLATE	3	\W　自分の部屋だ。	My room.
+BOILERPLATE	3	　――グイッ！	--*Tug!*
+BOILERPLATE	3	【蘭丸】　（……いない）	[Ranmaru] (...Nobody's here.)
+BOILERPLATE	3	\W　第２校舎の１階だ。	The 1st floor of the 2nd Building.
+BOILERPLATE	3	\W　図書館前だ。	In front of the Library.
+BOILERPLATE	3	\W　２階の東側だ。	The east wing of the 2nd floor.
+BOILERPLATE	3	【蘭丸】　（……誰かいる）	[Ranmaru] (...Someone's here.)
+BOILERPLATE	3	　――カラカラカラ。	--*Clatter-clatter-clatter.*
+BOILERPLATE	3	【蘭丸】　（……鍵が掛かっている）	[Ranmaru] (...It's locked.)
+BOILERPLATE	3	【蘭丸】　（……茶道部は閉まっている）	[Ranmaru] (...The Tea Ceremony Club is closed.)
+BOILERPLATE	3	\W　屋上に出た。	I stepped out onto the rooftop.
+BOILERPLATE	3	\W　ここは離れだ。	This is the Annex.
+BOILERPLATE	3	\W　ここは姉小路の屋敷の裏だ。	This is behind the Anekoji Estate.
